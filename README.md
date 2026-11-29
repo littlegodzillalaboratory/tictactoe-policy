@@ -251,3 +251,8 @@ Build reports:
 * [API Documentation](https://littlegodzillalaboratory.github.io/tictactoe-policy/doc/sphinx/index.html)
 
 <!-- END:BUILD_REPORTS -->
+
+Related projects:
+
+* [Toetactic](https://github.com/littlegodzillalaboratory/toetactic) - A terminal Tic Tac Toe game where you can battle AI opponents
+* [TicTacToe Models](https://github.com/littlegodzillalaboratory/tictactoe-models) - Trained policy models and evaluation metadata for configurable-size Tic-Tac-Toe
